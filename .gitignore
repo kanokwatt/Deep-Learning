@@ -23,3 +23,6 @@ desktop.ini
 # Generated data (downloaded / produced by notebooks)
 mnist.npz
 drawing_tensor.npy
+
+# Slide sources (PowerPoint) — publish PDFs in MNIST/CNN/PDF instead
+MNIST/CNN/PPT/

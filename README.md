@@ -2,7 +2,7 @@
 
 สื่อการสอน Deep Learning ภาษาไทย ใช้โจทย์จำแนกตัวเลขลายมือ **MNIST** ไล่จาก MLP พื้นฐาน → CNN ด้วย Keras → เขียน CNN เองทั้ง forward และ backpropagation ด้วย NumPy → ระบบวาดตัวเลขแล้วทำนายผล
 
-ทุกบทมี **Jupyter Notebook** คู่กับ **สไลด์ PowerPoint** และมีหน้า **HTML แบบ interactive** สำหรับทดลองในเบราว์เซอร์
+ทุกบทมี **Jupyter Notebook** คู่กับ **สไลด์ (PDF)** และมีหน้า **HTML แบบ interactive** สำหรับทดลองในเบราว์เซอร์
 
 ## ลำดับการเรียน
 
@@ -16,20 +16,20 @@
 ### ส่วนที่ 2 — CNN
 
 - Notebook และโมเดล `mnist_cnn.keras` อยู่ใน `MNIST/CNN/Code/`
-- สไลด์อยู่ใน `MNIST/CNN/PPT/`
+- สไลด์ (PDF) อยู่ใน `MNIST/CNN/PDF/`
 
-| บท | Notebook | Colab | เนื้อหา |
-|---|---|---|---|
-| 01 | `01_MNIST_Explorer_TH.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/Deep-Learning/blob/main/MNIST/CNN/Code/01_MNIST_Explorer_TH.ipynb) | สำรวจภาพ ตัวเลข และค่า pixel |
-| 02 | `02_CNN_Baseline_TH.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/Deep-Learning/blob/main/MNIST/CNN/Code/02_CNN_Baseline_TH.ipynb) | สร้าง CNN ด้วย Keras/TensorFlow → บันทึก `mnist_cnn.keras` |
-| 02b | `02b_CNN_Baseline_PyTorch_TH.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/Deep-Learning/blob/main/MNIST/CNN/Code/02b_CNN_Baseline_PyTorch_TH.ipynb) | CNN เดียวกับบท 02 แต่เขียนด้วย PyTorch พร้อม training loop เขียนเอง → บันทึก `mnist_cnn_pytorch.pt` |
-| 03 | `03_CNN_Visualization_TH.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/Deep-Learning/blob/main/MNIST/CNN/Code/03_CNN_Visualization_TH.ipynb) | แสดง kernels, feature maps และ Grad-CAM |
-| 04 | `04_CNN_From_Scratch_TH.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/Deep-Learning/blob/main/MNIST/CNN/Code/04_CNN_From_Scratch_TH.ipynb) | Forward propagation ด้วย NumPy (Conv, ReLU, MaxPool, Dense, Softmax) |
-| 05 | `05_CNN_Backpropagation_TH.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/Deep-Learning/blob/main/MNIST/CNN/Code/05_CNN_Backpropagation_TH.ipynb) | Backpropagation, gradient check และฝึกด้วย SGD → บันทึก `mnist_cnn_numpy.npz` |
-| 06 | `06_Interactive_CNN_Animation_TH.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/Deep-Learning/blob/main/MNIST/CNN/Code/06_Interactive_CNN_Animation_TH.ipynb) | Dashboard ดู forward / backward / SGD ทีละขั้น |
-| 07 | `07_Handwritten_Digit_Recognition_TH.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/Deep-Learning/blob/main/MNIST/CNN/Code/07_Handwritten_Digit_Recognition_TH.ipynb) | วาดตัวเลขบน canvas → preprocessing → ทำนายด้วย CNN NumPy |
+| บท | Notebook | Colab | สไลด์ | เนื้อหา |
+|---|---|---|---|---|
+| 01 | `01_MNIST_Explorer_TH.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/Deep-Learning/blob/main/MNIST/CNN/Code/01_MNIST_Explorer_TH.ipynb) | [📄 PDF](MNIST/CNN/PDF/01%20-%20MNIST%20Explorer%20%E0%B8%AA%E0%B8%B3%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%A0%E0%B8%B2%E0%B8%9E%20%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B9%80%E0%B8%A5%E0%B8%82%20%E0%B9%81%E0%B8%A5%E0%B8%B0%20pixel%20%E0%B8%81%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%20CNN.pdf) | สำรวจภาพ ตัวเลข และค่า pixel |
+| 02 | `02_CNN_Baseline_TH.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/Deep-Learning/blob/main/MNIST/CNN/Code/02_CNN_Baseline_TH.ipynb) | [📄 PDF](MNIST/CNN/PDF/02%20-%20CNN%20Baseline%20%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%20CNN%20%E0%B8%88%E0%B8%B3%E0%B9%81%E0%B8%99%E0%B8%81%20MNIST%20%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%20Keras%20TensorFlow.pdf) | สร้าง CNN ด้วย Keras/TensorFlow → บันทึก `mnist_cnn.keras` |
+| 02b | `02b_CNN_Baseline_PyTorch_TH.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/Deep-Learning/blob/main/MNIST/CNN/Code/02b_CNN_Baseline_PyTorch_TH.ipynb) | [📄 PDF](MNIST/CNN/PDF/02b%20-%20Keras%20vs%20PyTorch%20%E0%B9%80%E0%B8%9B%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%9A%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B8%A2%E0%B8%9A%20CNN%20Baseline%20%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%AB%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%99%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%95%E0%B9%88%E0%B8%B2%E0%B8%87.pdf) | CNN เดียวกับบท 02 แต่เขียนด้วย PyTorch พร้อม training loop เขียนเอง → บันทึก `mnist_cnn_pytorch.pt` |
+| 03 | `03_CNN_Visualization_TH.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/Deep-Learning/blob/main/MNIST/CNN/Code/03_CNN_Visualization_TH.ipynb) | [📄 PDF](MNIST/CNN/PDF/03%20-%20CNN%20Visualization%20kernels%2C%20feature%20maps%20%E0%B9%81%E0%B8%A5%E0%B8%B0%20Grad-CAM%20%E0%B8%9A%E0%B8%99%20MNIST.pdf) | แสดง kernels, feature maps และ Grad-CAM |
+| 04 | `04_CNN_From_Scratch_TH.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/Deep-Learning/blob/main/MNIST/CNN/Code/04_CNN_From_Scratch_TH.ipynb) | [📄 PDF](MNIST/CNN/PDF/04%20-%20CNN%20From%20Scratch%20Forward%20Propagation%20%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%20NumPy.pdf) | Forward propagation ด้วย NumPy (Conv, ReLU, MaxPool, Dense, Softmax) |
+| 05 | `05_CNN_Backpropagation_TH.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/Deep-Learning/blob/main/MNIST/CNN/Code/05_CNN_Backpropagation_TH.ipynb) | [📄 PDF](MNIST/CNN/PDF/05%20-%20CNN%20Backpropagation%20%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%20NumPy%20gradient%20check%20%E0%B9%81%E0%B8%A5%E0%B8%B0%20SGD.pdf) | Backpropagation, gradient check และฝึกด้วย SGD → บันทึก `mnist_cnn_numpy.npz` |
+| 06 | `06_Interactive_CNN_Animation_TH.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/Deep-Learning/blob/main/MNIST/CNN/Code/06_Interactive_CNN_Animation_TH.ipynb) | [📄 PDF](MNIST/CNN/PDF/06%20-%20Interactive%20CNN%20Animation%20Forward%2C%20Backward%20%E0%B9%81%E0%B8%A5%E0%B8%B0%20SGD%20%E0%B8%97%E0%B8%B5%E0%B8%A5%E0%B8%B0%E0%B8%82%E0%B8%B1%E0%B9%89%E0%B8%99.pdf) | Dashboard ดู forward / backward / SGD ทีละขั้น |
+| 07 | `07_Handwritten_Digit_Recognition_TH.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/Deep-Learning/blob/main/MNIST/CNN/Code/07_Handwritten_Digit_Recognition_TH.ipynb) | [📄 PDF](MNIST/CNN/PDF/07%20-%20Handwritten%20Digit%20Recognition%20Canvas%2C%20Preprocessing%20%E0%B9%81%E0%B8%A5%E0%B8%B0%20CNN%20NumPy.pdf) | วาดตัวเลขบน canvas → preprocessing → ทำนายด้วย CNN NumPy |
 
-แต่ละบทมีสไลด์ `.pptx` ใน `MNIST/CNN/PPT/` ชื่อขึ้นต้นด้วยเลขบทเดียวกัน
+กดลิงก์ **📄 PDF** เพื่อเปิดสไลด์ของแต่ละบท (ไฟล์อยู่ใน `MNIST/CNN/PDF/`)
 
 > **หมายเหตุ:** บท 03–04 ใช้ `mnist_cnn.keras` (มีใน repo แล้ว) ส่วนบท 06–07 ใช้ weights `mnist_cnn_numpy.npz` ที่ได้จาก **การรันบท 05 ให้จบก่อน**
 

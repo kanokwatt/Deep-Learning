@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Level 3: ภายในโครงข่ายประสาทเทียม MNIST</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&family=Noto+Serif:ital@0;1&family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@400&family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@400&family=Noto+Sans+Thai:wght@400;500;600&family=Noto+Serif+Thai:wght@400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper:   #f5f5f5;   /* white-smoke */
+      --color-ink:     #2d3142;   /* jet-black */
+      --color-muted:   #4f5d75;   /* blue-slate */
+      --color-accent:  #bf4520;   /* burnt-tangerine */
+      --font-sans:     'Geist', 'Noto Sans Thai', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', 'Noto Serif', 'Noto Serif Thai', 'Noto Serif KR', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      color: var(--color-ink);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 2rem;
+    }
+
+    .frame { max-width: 1200px; width: 100%; }
+    /* The SVG holds its readable width (min-width == the viewBox width, so the
+       type ramp is never silently scaled down). This wrapper lets a narrow
+       screen scroll the diagram instead of the whole page. */
+    .diagram-container { width: 100%; overflow-x: auto; }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-muted);
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem);
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--color-ink);
+      margin-bottom: 1.5rem;
+    }
+
+    svg { width: 100%; min-width: 1000px; display: block; }
+    /* Paper has no scrollbar, so the local scroller would clip instead of
+       scroll. Let the diagram scale down to the sheet: smaller but whole
+       beats sharp but cut off. Must come after the svg rule above - a media
+       query adds no specificity, so a later plain rule would win. */
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Flowchart · Level 3 · Advanced Visualization (17 node)</p>
+    <h1>Level 3: ภายในโครงข่ายประสาทเทียม MNIST</h1>
+
+    <div class="diagram-container">
+      <svg viewBox="0 0 1000 1340" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="mnist-level3-flow-title mnist-level3-flow-desc">
+        <title id="mnist-level3-flow-title">Level 3: การวิเคราะห์ภายในโครงข่ายประสาทเทียม MNIST</title>
+        <desc id="mnist-level3-flow-desc">Flowchart: เตรียมข้อมูล สร้างพารามิเตอร์ ตรวจ gradient ฝึก 10 epoch พร้อมเก็บ snapshot แล้วนำ snapshot ไปวิเคราะห์ 5 ด้าน ก่อนประเมินบน test set</desc>
+        <defs>
+          <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/></marker>
+          <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bf4520"/></marker>
+          <marker id="arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#f5f5f5"/>
+        <line x1="500" y1="84" x2="500" y2="116" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="500" y1="172" x2="500" y2="204" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="500" y1="260" x2="500" y2="292" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="500" y1="348" x2="500" y2="392" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="500" y1="512" x2="500" y2="556" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="500" y1="612" x2="500" y2="652" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M380,680 H308 Q300,680 300,672 V460 Q300,452 308,452 H380" fill="none" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="620" y1="452" x2="700" y2="452" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="820" y1="480" x2="820" y2="780" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="124" y1="836" x2="124" y2="892" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="124" y1="1008" x2="124" y2="1064" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="312" y1="836" x2="312" y2="892" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="312" y1="1008" x2="312" y2="1064" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="500" y1="836" x2="500" y2="892" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="500" y1="1008" x2="500" y2="1064" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="688" y1="836" x2="688" y2="892" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="688" y1="1008" x2="688" y2="1064" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="876" y1="836" x2="876" y2="892" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="876" y1="1008" x2="876" y2="1064" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="500" y1="1120" x2="500" y2="1164" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+        <rect x="512" y="526" width="32" height="16" rx="2" fill="#f5f5f5"/><text x="528" y="538" fill="#5a6580" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans Thai', sans-serif" text-anchor="middle">ใช่</text>
+<rect x="644" y="426" width="32" height="16" rx="2" fill="#f5f5f5"/><text x="660" y="438" fill="#5a6580" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans Thai', sans-serif" text-anchor="middle">ไม่</text>
+<rect x="208" y="556" width="84" height="16" rx="2" fill="#f5f5f5"/><text x="250" y="568" fill="#5a6580" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans Thai', sans-serif" text-anchor="middle">epoch ถัดไป</text>
+        <rect x="420" y="40" width="160" height="44" rx="20" fill="rgba(45,49,66,0.03)" stroke="rgba(45,49,66,0.30)" stroke-width="1"/><text x="500" y="66" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans Thai', sans-serif" text-anchor="middle">เริ่มต้น</text>
+<rect x="380" y="116" width="240" height="56" rx="6" fill="#f5f5f5"/><rect x="380" y="116" width="240" height="56" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/><text x="500" y="141" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans Thai', sans-serif" text-anchor="middle">โหลด + เตรียมข้อมูล MNIST</text><text x="500" y="157" fill="#4f5d75" font-size="9" font-family="'Geist Mono', 'Noto Sans Thai', monospace" text-anchor="middle">55,000/5,000/10,000 · 784 · 0–1</text>
+<rect x="380" y="204" width="240" height="56" rx="6" fill="#f5f5f5"/><rect x="380" y="204" width="240" height="56" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/><text x="500" y="229" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans Thai', sans-serif" text-anchor="middle">สร้างพารามิเตอร์ (Initial)</text><text x="500" y="245" fill="#4f5d75" font-size="9" font-family="'Geist Mono', 'Noto Sans Thai', monospace" text-anchor="middle">784→32→16→10 · 25,818 params</text>
+<rect x="380" y="292" width="240" height="56" rx="6" fill="#f5f5f5"/><rect x="380" y="292" width="240" height="56" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/><text x="500" y="317" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans Thai', sans-serif" text-anchor="middle">Gradient check</text><text x="500" y="333" fill="#4f5d75" font-size="9" font-family="'Geist Mono', 'Noto Sans Thai', monospace" text-anchor="middle">analytic vs finite diff · eps=1e-5</text>
+<polygon points="500,392 620,452 500,512 380,452" fill="#ffffff" stroke="#2d3142" stroke-width="1"/><text x="500" y="456" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist Mono', 'Noto Sans Thai', monospace" text-anchor="middle">epoch &lt; 10 ?</text>
+<rect x="380" y="556" width="240" height="56" rx="6" fill="#f5f5f5"/><rect x="380" y="556" width="240" height="56" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/><text x="500" y="581" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans Thai', sans-serif" text-anchor="middle">ฝึก 1 epoch (mini-batch SGD)</text><text x="500" y="597" fill="#4f5d75" font-size="9" font-family="'Geist Mono', 'Noto Sans Thai', monospace" text-anchor="middle">forward→backward→update ×430</text>
+<rect x="380" y="652" width="240" height="56" rx="6" fill="#f5f5f5"/><rect x="380" y="652" width="240" height="56" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/><text x="500" y="677" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans Thai', sans-serif" text-anchor="middle">วัดผล Train/Val + เก็บ snapshot</text><text x="500" y="693" fill="#4f5d75" font-size="9" font-family="'Geist Mono', 'Noto Sans Thai', monospace" text-anchor="middle">loss · acc · copy W,B</text>
+<rect x="700" y="424" width="240" height="56" rx="6" fill="#f5f5f5"/><rect x="700" y="424" width="240" height="56" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/><text x="820" y="449" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans Thai', sans-serif" text-anchor="middle">กราฟ Loss / Accuracy</text><text x="820" y="465" fill="#4f5d75" font-size="9" font-family="'Geist Mono', 'Noto Sans Thai', monospace" text-anchor="middle">train vs validation ต่อ epoch</text>
+<rect x="40" y="780" width="920" height="56" rx="6" fill="#f5f5f5"/><rect x="40" y="780" width="920" height="56" rx="6" fill="rgba(191,69,32,0.08)" stroke="#bf4520" stroke-width="1"/><text x="500" y="805" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans Thai', sans-serif" text-anchor="middle">snapshots · 11 checkpoints (epoch 0–10)</text><text x="500" y="821" fill="#4f5d75" font-size="9" font-family="'Geist Mono', 'Noto Sans Thai', monospace" text-anchor="middle">คัดลอก W, B หลังจบแต่ละ epoch · สำรวจด้วย validation set เท่านั้น</text>
+<rect x="40" y="892" width="168" height="116" rx="6" fill="#f5f5f5"/><rect x="40" y="892" width="168" height="116" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/><text x="124" y="918" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans Thai', sans-serif" text-anchor="middle">Weight heatmaps</text><text x="124" y="938" fill="#4f5d75" font-size="9" font-family="'Geist Mono', 'Noto Sans Thai', monospace" text-anchor="middle">§7 · W1 คอลัมน์ละ neuron</text><text x="124" y="952" fill="#4f5d75" font-size="9" font-family="'Geist Mono', 'Noto Sans Thai', monospace" text-anchor="middle">784 → 28×28 · 32 neuron</text><text x="124" y="966" fill="#4f5d75" font-size="9" font-family="'Geist Mono', 'Noto Sans Thai', monospace" text-anchor="middle">สเกลสีร่วมทุก epoch</text>
+<rect x="228" y="892" width="168" height="116" rx="6" fill="#f5f5f5"/><rect x="228" y="892" width="168" height="116" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/><text x="312" y="918" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans Thai', sans-serif" text-anchor="middle">Activation / Gradient</text><text x="312" y="938" fill="#4f5d75" font-size="9" font-family="'Geist Mono', 'Noto Sans Thai', monospace" text-anchor="middle">§8 · epoch/sample/neuron/η</text><text x="312" y="952" fill="#4f5d75" font-size="9" font-family="'Geist Mono', 'Noto Sans Thai', monospace" text-anchor="middle">forward+backward 1 ภาพ</text><text x="312" y="966" fill="#4f5d75" font-size="9" font-family="'Geist Mono', 'Noto Sans Thai', monospace" text-anchor="middle">จำลอง SGD บนสำเนา</text><text x="312" y="980" fill="#4f5d75" font-size="9" font-family="'Geist Mono', 'Noto Sans Thai', monospace" text-anchor="middle">ก่อน/หลัง: softmax, loss</text>
+<rect x="416" y="892" width="168" height="116" rx="6" fill="#f5f5f5"/><rect x="416" y="892" width="168" height="116" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/><text x="500" y="918" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans Thai', sans-serif" text-anchor="middle">PCA representation</text><text x="500" y="938" fill="#4f5d75" font-size="9" font-family="'Geist Mono', 'Noto Sans Thai', monospace" text-anchor="middle">§9 · probe val 1,000 ภาพ</text><text x="500" y="952" fill="#4f5d75" font-size="9" font-family="'Geist Mono', 'Noto Sans Thai', monospace" text-anchor="middle">SVD ฐาน PCA: ckpt สุดท้าย</text><text x="500" y="966" fill="#4f5d75" font-size="9" font-family="'Geist Mono', 'Noto Sans Thai', monospace" text-anchor="middle">ฉายทุก epoch · 4 layer</text>
+<rect x="604" y="892" width="168" height="116" rx="6" fill="#f5f5f5"/><rect x="604" y="892" width="168" height="116" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/><text x="688" y="918" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans Thai', sans-serif" text-anchor="middle">Gradient flow</text><text x="688" y="938" fill="#4f5d75" font-size="9" font-family="'Geist Mono', 'Noto Sans Thai', monospace" text-anchor="middle">§10 · probe batch 128 ภาพ</text><text x="688" y="952" fill="#4f5d75" font-size="9" font-family="'Geist Mono', 'Noto Sans Thai', monospace" text-anchor="middle">grad RMS · zero fraction</text><text x="688" y="966" fill="#4f5d75" font-size="9" font-family="'Geist Mono', 'Noto Sans Thai', monospace" text-anchor="middle">weight drift เทียบ epoch 0</text>
+<rect x="792" y="892" width="168" height="116" rx="6" fill="#f5f5f5"/><rect x="792" y="892" width="168" height="116" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/><text x="876" y="918" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans Thai', sans-serif" text-anchor="middle">Validation errors</text><text x="876" y="938" fill="#4f5d75" font-size="9" font-family="'Geist Mono', 'Noto Sans Thai', monospace" text-anchor="middle">§11 · ภาพที่ผิดมั่นใจสูง</text><text x="876" y="952" fill="#4f5d75" font-size="9" font-family="'Geist Mono', 'Noto Sans Thai', monospace" text-anchor="middle">เรียงตาม prob คลาสทำนาย</text><text x="876" y="966" fill="#4f5d75" font-size="9" font-family="'Geist Mono', 'Noto Sans Thai', monospace" text-anchor="middle">12 ภาพ: จริง→ทำนาย (%)</text>
+<rect x="40" y="1064" width="920" height="56" rx="6" fill="#f5f5f5"/><rect x="40" y="1064" width="920" height="56" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/><text x="500" y="1089" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans Thai', sans-serif" text-anchor="middle">Final test evaluation</text><text x="500" y="1105" fill="#4f5d75" font-size="9" font-family="'Geist Mono', 'Noto Sans Thai', monospace" text-anchor="middle">หลังเลือก hyperparameters แล้วเท่านั้น · loss · accuracy · confusion matrix · ภาพที่ผิด 12 ภาพ</text>
+<rect x="420" y="1164" width="160" height="44" rx="20" fill="rgba(45,49,66,0.03)" stroke="rgba(45,49,66,0.30)" stroke-width="1"/><text x="500" y="1190" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans Thai', sans-serif" text-anchor="middle">จบ</text>
+        <text x="40" y="56" fill="#4f5d75" font-size="8" font-family="'Geist Mono', 'Noto Sans Thai', monospace" letter-spacing="0.18em">LEVEL 2 · RECAP</text><text x="40" y="768" fill="#bf4520" font-size="8" font-family="'Geist Mono', 'Noto Sans Thai', monospace" letter-spacing="0.18em">LEVEL 3 · NEW — INSIDE THE NETWORK</text>
+        <line x1="40" y1="1260" x2="960" y2="1260" stroke="rgba(45,49,66,0.10)" stroke-width="0.8"/><text x="40" y="1278" fill="#4f5d75" font-size="8" font-family="'Geist Mono', 'Noto Sans Thai', monospace" letter-spacing="0.18em">LEGEND · SHAPE CARRIES TYPE</text><rect x="40" y="1294" width="24" height="12" rx="6" fill="rgba(45,49,66,0.03)" stroke="rgba(45,49,66,0.30)"/><text x="72" y="1304" fill="#4f5d75" font-size="12" font-family="'Geist', 'Noto Sans Thai', sans-serif">จุดเริ่ม / จุดจบ</text><rect x="220" y="1294" width="24" height="12" rx="2" fill="#fff" stroke="#2d3142"/><text x="252" y="1304" fill="#4f5d75" font-size="12" font-family="'Geist', 'Noto Sans Thai', sans-serif">ขั้นตอน</text><polygon points="352,1300 364,1294 376,1300 364,1306" fill="#fff" stroke="#2d3142"/><text x="388" y="1304" fill="#4f5d75" font-size="12" font-family="'Geist', 'Noto Sans Thai', sans-serif">เงื่อนไขตัดสินใจ</text><rect x="540" y="1294" width="24" height="12" rx="2" fill="rgba(191,69,32,0.08)" stroke="#bf4520"/><text x="576" y="1304" fill="#4f5d75" font-size="12" font-family="'Geist', 'Noto Sans Thai', sans-serif">จุดเน้น: snapshots ที่ใช้วิเคราะห์</text><line x1="760" y1="1300" x2="788" y2="1300" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/><text x="796" y="1304" fill="#4f5d75" font-size="12" font-family="'Geist', 'Noto Sans Thai', sans-serif">ลำดับการทำงาน</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

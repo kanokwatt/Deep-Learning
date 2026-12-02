@@ -13,7 +13,10 @@
 | `MNIST/Level 2 - MNIST from Scratch (MLP 784→32→16→10).pptx` | สร้าง MLP 784→32→16→10 ด้วยตัวเอง |
 | `MNIST/Level 3 - Inside the Neural Network (MNIST + NumPy).pptx` | เจาะการทำงานภายในโครงข่ายด้วย NumPy |
 
-### ส่วนที่ 2 — CNN (`MNIST/CNN/`)
+### ส่วนที่ 2 — CNN
+
+- Notebook และโมเดล `mnist_cnn.keras` อยู่ใน `MNIST/CNN/Code/`
+- สไลด์อยู่ใน `MNIST/CNN/PPT/`
 
 | บท | Notebook | เนื้อหา |
 |---|---|---|
@@ -25,7 +28,7 @@
 | 06 | `06_Interactive_CNN_Animation_TH.ipynb` | Dashboard ดู forward / backward / SGD ทีละขั้น |
 | 07 | `07_Handwritten_Digit_Recognition_TH.ipynb` | วาดตัวเลขบน canvas → preprocessing → ทำนายด้วย CNN NumPy |
 
-แต่ละบทมีสไลด์ `.pptx` ชื่อขึ้นต้นด้วยเลขบทเดียวกัน
+แต่ละบทมีสไลด์ `.pptx` ใน `MNIST/CNN/PPT/` ชื่อขึ้นต้นด้วยเลขบทเดียวกัน
 
 > **หมายเหตุ:** บท 03–04 ใช้ `mnist_cnn.keras` (มีใน repo แล้ว) ส่วนบท 06–07 ใช้ weights `mnist_cnn_numpy.npz` ที่ได้จาก **การรันบท 05 ให้จบก่อน**
 

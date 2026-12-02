@@ -19,3 +19,7 @@ desktop.ini
 # Editors
 .vscode/
 .idea/
+
+# Generated data (downloaded / produced by notebooks)
+mnist.npz
+drawing_tensor.npy

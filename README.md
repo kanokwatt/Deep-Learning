@@ -22,6 +22,7 @@
 |---|---|---|---|
 | 01 | `01_MNIST_Explorer_TH.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/Deep-Learning/blob/main/MNIST/CNN/Code/01_MNIST_Explorer_TH.ipynb) | สำรวจภาพ ตัวเลข และค่า pixel |
 | 02 | `02_CNN_Baseline_TH.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/Deep-Learning/blob/main/MNIST/CNN/Code/02_CNN_Baseline_TH.ipynb) | สร้าง CNN ด้วย Keras/TensorFlow → บันทึก `mnist_cnn.keras` |
+| 02b | `02b_CNN_Baseline_PyTorch_TH.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/Deep-Learning/blob/main/MNIST/CNN/Code/02b_CNN_Baseline_PyTorch_TH.ipynb) | CNN เดียวกับบท 02 แต่เขียนด้วย PyTorch พร้อม training loop เขียนเอง → บันทึก `mnist_cnn_pytorch.pt` |
 | 03 | `03_CNN_Visualization_TH.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/Deep-Learning/blob/main/MNIST/CNN/Code/03_CNN_Visualization_TH.ipynb) | แสดง kernels, feature maps และ Grad-CAM |
 | 04 | `04_CNN_From_Scratch_TH.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/Deep-Learning/blob/main/MNIST/CNN/Code/04_CNN_From_Scratch_TH.ipynb) | Forward propagation ด้วย NumPy (Conv, ReLU, MaxPool, Dense, Softmax) |
 | 05 | `05_CNN_Backpropagation_TH.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/Deep-Learning/blob/main/MNIST/CNN/Code/05_CNN_Backpropagation_TH.ipynb) | Backpropagation, gradient check และฝึกด้วย SGD → บันทึก `mnist_cnn_numpy.npz` |
@@ -53,6 +54,7 @@ pip install numpy matplotlib tensorflow ipywidgets ipycanvas pillow jupyter
 ```
 
 - บท 01–04 ใช้ `tensorflow` / `keras`
+- บท 02b ใช้ `torch` และ `torchvision` (`pip install torch torchvision`)
 - บท 05–07 ใช้แค่ NumPy (ดาวน์โหลด `mnist.npz` อัตโนมัติ)
 - บท 07 ใช้ `ipycanvas` สำหรับกระดานวาด (รองรับ Google Colab)
 

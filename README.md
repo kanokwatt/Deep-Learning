@@ -31,15 +31,15 @@
 
 ### ส่วนที่ 3 — หน้า HTML แบบ interactive
 
-เปิดไฟล์ในเบราว์เซอร์ได้ทันที ไม่ต้องติดตั้งอะไร
+กดลิงก์เพื่อเปิดใช้งานออนไลน์ได้ทันที ไม่ต้องติดตั้งอะไร (หรือดาวน์โหลดไฟล์แล้วเปิดในเบราว์เซอร์)
 
-| ไฟล์ | เนื้อหา |
+| หน้า | เนื้อหา |
 |---|---|
-| `MNIST/MNIST_Interactive_Lab.html` | MNIST Lab ทดลองในเบราว์เซอร์ |
-| `MNIST/flowchart-mnist-full.html` | ภาพรวมการทำงานทั้งหมดในแผนภาพเดียว |
-| `MNIST/flowchart-mnist-level3.html` | ภายในโครงข่ายประสาทเทียม |
-| `MNIST/flowchart-mnist-level4-1-python.html` | ฝึก ตรวจ และ export โมเดลเป็น HTML |
-| `MNIST/flowchart-mnist-level4-2-browser.html` | Drawing Lab — จากภาพวาดสู่ผลทำนาย |
+| [MNIST Interactive Lab](https://kanokwatt.github.io/Deep-Learning/MNIST/MNIST_Interactive_Lab.html) | MNIST Lab ทดลองในเบราว์เซอร์ |
+| [Flowchart: ภาพรวมทั้งหมด](https://kanokwatt.github.io/Deep-Learning/MNIST/flowchart-mnist-full.html) | ภาพรวมการทำงานทั้งหมดในแผนภาพเดียว |
+| [Flowchart: Level 3](https://kanokwatt.github.io/Deep-Learning/MNIST/flowchart-mnist-level3.html) | ภายในโครงข่ายประสาทเทียม |
+| [Flowchart: Level 4.1 — Python](https://kanokwatt.github.io/Deep-Learning/MNIST/flowchart-mnist-level4-1-python.html) | ฝึก ตรวจ และ export โมเดลเป็น HTML |
+| [Flowchart: Level 4.2 — Browser](https://kanokwatt.github.io/Deep-Learning/MNIST/flowchart-mnist-level4-2-browser.html) | Drawing Lab — จากภาพวาดสู่ผลทำนาย |
 
 ## การติดตั้ง
 

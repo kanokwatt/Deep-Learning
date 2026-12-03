@@ -74,6 +74,7 @@
 pip install numpy pandas scikit-learn matplotlib tensorflow ipywidgets ipycanvas pillow jupyter
 ```
 
+- ส่วน Dataset (California Housing) เป็นสไลด์ PDF เปิดอ่านได้ทันที ไม่ต้องติดตั้งอะไรเพิ่ม (ถ้าต้องการโหลดข้อมูลมาดูเอง ใช้ `sklearn.datasets.fetch_california_housing()` จาก `scikit-learn` ซึ่งดาวน์โหลดข้อมูลอัตโนมัติ)
 - บท House Price ใช้ `tensorflow` / `keras`, `scikit-learn` และ `pandas` (ข้อมูล California Housing ดาวน์โหลดอัตโนมัติ)
 - บท 01–04 ใช้ `tensorflow` / `keras`
 - บท 02b ใช้ `torch` และ `torchvision` (`pip install torch torchvision`)

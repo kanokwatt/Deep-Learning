@@ -10,11 +10,12 @@
 
 เปรียบเทียบการทำนายราคาบ้านด้วยข้อมูลดิบกับข้อมูลที่ผ่านการ standardize เพื่อให้เห็นว่าการปรับสเกลข้อมูลช่วยให้โมเดลเรียนรู้ได้ดีขึ้น
 
-| ไฟล์ | เนื้อหา |
-|---|---|
-| `House/Code/house_price_standardization_thai_comments.ipynb` [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/Deep-Learning/blob/main/House/Code/house_price_standardization_thai_comments.ipynb) | Notebook พร้อมคำอธิบายภาษาไทย |
-| [📄 PDF](House/PDF/House%20Price%20Prediction%20Raw%20vs%20Standardization.pdf) | สไลด์ประกอบ |
-| `House/Code/house_price_results.csv` | ผลเปรียบเทียบ MAE / RMSE / R² (Raw, Standardized, Dummy mean) |
+- Notebook และไฟล์ผลลัพธ์ `house_price_results.csv` อยู่ใน `House/Code/`
+- สไลด์ (PDF) อยู่ใน `House/PDF/`
+
+| บท | Notebook | Colab | สไลด์ | เนื้อหา |
+|---|---|---|---|---|
+| House | `house_price_standardization_thai_comments.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/Deep-Learning/blob/main/House/Code/house_price_standardization_thai_comments.ipynb) | [📄 PDF](House/PDF/House%20Price%20Prediction%20Raw%20vs%20Standardization.pdf) | ทำนายราคาบ้าน (California Housing) เทียบข้อมูลดิบกับ standardize → บันทึกผล MAE / RMSE / R² ลง `house_price_results.csv` |
 
 ### ส่วนที่ 2 — MLP (Multi-Layer Perceptron)
 

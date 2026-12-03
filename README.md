@@ -27,14 +27,14 @@
 |---|---|---|---|---|
 | House | `house_price_standardization_thai_comments.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/Deep-Learning/blob/main/House/Code/house_price_standardization_thai_comments.ipynb) | [📄 PDF](House/PDF/House%20Price%20Prediction%20Raw%20vs%20Standardization.pdf) | ทำนายราคาบ้าน (California Housing) เทียบข้อมูลดิบกับ standardize → บันทึกผล MAE / RMSE / R² ลง `house_price_results.csv` |
 
-### ส่วนที่ 3 — MLP (Multi-Layer Perceptron)
+### ส่วนที่ 3 — MNIST: MLP (Multi-Layer Perceptron)
 
 | ไฟล์ | เนื้อหา |
 |---|---|
 | [📄 Level 2 - MNIST from Scratch (MLP 784→32→16→10).pdf](MNIST/Level%202%20-%20MNIST%20from%20Scratch%20%28MLP%20784%E2%86%9232%E2%86%9216%E2%86%9210%29.pdf) | สร้าง MLP 784→32→16→10 ด้วยตัวเอง |
 | [📄 Level 3 - Inside the Neural Network (MNIST + NumPy).pdf](MNIST/Level%203%20-%20Inside%20the%20Neural%20Network%20%28MNIST%20%2B%20NumPy%29.pdf) | เจาะการทำงานภายในโครงข่ายด้วย NumPy |
 
-### ส่วนที่ 4 — CNN
+### ส่วนที่ 4 — MNIST: CNN
 
 - Notebook และโมเดล `mnist_cnn.keras` อยู่ใน `MNIST/CNN/Code/`
 - สไลด์ (PDF) อยู่ใน `MNIST/CNN/PDF/`
@@ -54,7 +54,7 @@
 
 > **หมายเหตุ:** บท 03–04 ใช้ `mnist_cnn.keras` (มีใน repo แล้ว) ส่วนบท 06–07 ใช้ weights `mnist_cnn_numpy.npz` ที่ได้จาก **การรันบท 05 ให้จบก่อน**
 
-### ส่วนที่ 5 — หน้า HTML แบบ interactive
+### ส่วนที่ 5 — MNIST: หน้า HTML แบบ interactive
 
 กดลิงก์เพื่อเปิดใช้งานออนไลน์ได้ทันที ไม่ต้องติดตั้งอะไร (หรือดาวน์โหลดไฟล์แล้วเปิดในเบราว์เซอร์)
 

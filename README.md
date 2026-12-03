@@ -15,6 +15,7 @@
 
 | บท | Notebook | Colab | สไลด์ | เนื้อหา |
 |---|---|---|---|---|
+| Dataset | — | — | [📄 PDF](House/PDF/california_housing_features_thai.pdf) | ทำความรู้จัก California Housing (20,640 พื้นที่, 8 features + 1 target): ความหมาย/หน่วยของแต่ละ feature, Mean vs Median, ค่าสรุประดับพื้นที่ (median, ratio, total) และพิกัดภูมิศาสตร์ — ควรอ่านก่อนเริ่ม notebook |
 | House | `house_price_standardization_thai_comments.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/Deep-Learning/blob/main/House/Code/house_price_standardization_thai_comments.ipynb) | [📄 PDF](House/PDF/House%20Price%20Prediction%20Raw%20vs%20Standardization.pdf) | ทำนายราคาบ้าน (California Housing) เทียบข้อมูลดิบกับ standardize → บันทึกผล MAE / RMSE / R² ลง `house_price_results.csv` |
 
 ### ส่วนที่ 2 — MLP (Multi-Layer Perceptron)

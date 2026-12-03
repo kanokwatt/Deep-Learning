@@ -24,5 +24,7 @@ desktop.ini
 mnist.npz
 drawing_tensor.npy
 
-# Slide sources (PowerPoint) — publish PDFs in MNIST/CNN/PDF instead
+# Slide sources (PowerPoint) — publish PDFs instead
+*.pptx
 MNIST/CNN/PPT/
+House/PPT/

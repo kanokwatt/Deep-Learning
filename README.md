@@ -10,8 +10,8 @@
 
 | ไฟล์ | เนื้อหา |
 |---|---|
-| `MNIST/Level 2 - MNIST from Scratch (MLP 784→32→16→10).pptx` | สร้าง MLP 784→32→16→10 ด้วยตัวเอง |
-| `MNIST/Level 3 - Inside the Neural Network (MNIST + NumPy).pptx` | เจาะการทำงานภายในโครงข่ายด้วย NumPy |
+| [📄 Level 2 - MNIST from Scratch (MLP 784→32→16→10).pdf](MNIST/Level%202%20-%20MNIST%20from%20Scratch%20%28MLP%20784%E2%86%9232%E2%86%9216%E2%86%9210%29.pdf) | สร้าง MLP 784→32→16→10 ด้วยตัวเอง |
+| [📄 Level 3 - Inside the Neural Network (MNIST + NumPy).pdf](MNIST/Level%203%20-%20Inside%20the%20Neural%20Network%20%28MNIST%20%2B%20NumPy%29.pdf) | เจาะการทำงานภายในโครงข่ายด้วย NumPy |
 
 ### ส่วนที่ 2 — CNN
 
@@ -44,6 +44,16 @@
 | [Flowchart: Level 3](https://kanokwatt.github.io/Deep-Learning/MNIST/flowchart-mnist-level3.html) | ภายในโครงข่ายประสาทเทียม |
 | [Flowchart: Level 4.1 — Python](https://kanokwatt.github.io/Deep-Learning/MNIST/flowchart-mnist-level4-1-python.html) | ฝึก ตรวจ และ export โมเดลเป็น HTML |
 | [Flowchart: Level 4.2 — Browser](https://kanokwatt.github.io/Deep-Learning/MNIST/flowchart-mnist-level4-2-browser.html) | Drawing Lab — จากภาพวาดสู่ผลทำนาย |
+
+### ส่วนที่ 4 — House Price Prediction (Raw vs Standardization)
+
+เปรียบเทียบการทำนายราคาบ้านด้วยข้อมูลดิบกับข้อมูลที่ผ่านการ standardize
+
+| ไฟล์ | เนื้อหา |
+|---|---|
+| `House/Code/house_price_standardization_thai_comments.ipynb` [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/Deep-Learning/blob/main/House/Code/house_price_standardization_thai_comments.ipynb) | Notebook พร้อมคำอธิบายภาษาไทย |
+| [📄 PDF](House/PDF/House%20Price%20Prediction%20Raw%20vs%20Standardization.pdf) | สไลด์ประกอบ |
+| `House/Code/house_price_results.csv` | ผลเปรียบเทียบ MAE / RMSE / R² (Raw, Standardized, Dummy mean) |
 
 ## การติดตั้ง
 

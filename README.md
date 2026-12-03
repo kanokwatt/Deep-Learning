@@ -1,6 +1,6 @@
 # Deep Learning from Scratch — House Price & MNIST (ภาษาไทย)
 
-สื่อการสอน Deep Learning ภาษาไทย เริ่มจากโจทย์ทำนาย**ราคาบ้าน** (ผลของการ standardize ข้อมูล) แล้วต่อด้วยโจทย์จำแนกตัวเลขลายมือ **MNIST** ไล่จาก MLP พื้นฐาน → CNN ด้วย Keras → เขียน CNN เองทั้ง forward และ backpropagation ด้วย NumPy → ระบบวาดตัวเลขแล้วทำนายผล
+สื่อการสอน Deep Learning ภาษาไทย เริ่มจากทำความรู้จัก**ชุดข้อมูล California Housing** (ความหมายของแต่ละ feature และการสรุปข้อมูลระดับพื้นที่) ต่อด้วยโจทย์ทำนาย**ราคาบ้าน** (ผลของการ standardize ข้อมูล) แล้วต่อด้วยโจทย์จำแนกตัวเลขลายมือ **MNIST** ไล่จาก MLP พื้นฐาน → CNN ด้วย Keras → เขียน CNN เองทั้ง forward และ backpropagation ด้วย NumPy → ระบบวาดตัวเลขแล้วทำนายผล
 
 ทุกบทมี **Jupyter Notebook** คู่กับ **สไลด์ (PDF)** และมีหน้า **HTML แบบ interactive** สำหรับทดลองในเบราว์เซอร์
 
